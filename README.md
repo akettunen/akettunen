@@ -6,7 +6,7 @@
 [Python](https://www.python.org/), [HTML](https://html.spec.whatwg.org/), [Rust](https://rust-lang.org/) (little bit)
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=py,rust,html,discord,windows,linux,git,vscodium,github"
+  <img src="https://skillicons.dev/icons?i=py,rust,html,windows,linux,git,vscodium,github"
 </div>
 
 ## Socials
