@@ -4,7 +4,7 @@
 
 ## Skills
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=py,rust,html,windows,linux,git"
+  <img src="https://skillicons.dev/icons?i=py,rust,html,css,windows,linux,git"
 </div>
 
 ## Socials
