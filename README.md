@@ -15,5 +15,5 @@
 > (Linked in profile)
 
 <p>
-  <img src="https://raw.githubusercontent.com/akx25/akx25/output/github-snake-dark.svg" alt="GitHub Snake">
+  <img src="https://raw.githubusercontent.com/akettunen/akettunen/output/github-snake-dark.svg" alt="GitHub Snake">
 </p>
