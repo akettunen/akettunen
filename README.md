@@ -10,8 +10,7 @@
 </div>
 
 ## Socials
-+ [My Codeberg](https://codeberg.org/akettunen) (also linked in profile) <img width="64" height="64" alt="codeberg" src="https://github.com/user-attachments/assets/1195c5b5-8f0e-4082-b386-3fc469f4d068" />
-"
++ [My Codeberg](https://codeberg.org/akettunen) (also linked in profile) <img width="8" height="8" alt="codeberg" src="https://github.com/user-attachments/assets/1195c5b5-8f0e-4082-b386-3fc469f4d068" />
 + [Add me on Discord](https://discord.com/users/1555173111761215622) (also linked in profile)
 
 <p>
