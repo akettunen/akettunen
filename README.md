@@ -6,11 +6,12 @@
 [Python](https://www.python.org/), [HTML](https://html.spec.whatwg.org/), [Rust](https://rust-lang.org/) (little bit)
 
 <div align="left">
-  <img src="https://skillicons.dev/icons?i=py,rust,html,discord,windows,linux,git,vscodium,vscode,visualstudio,github,arch" />&nbsp;&nbsp;<img src="https://skills.syvixor.com/api/icons?i=codeberg" />&nbsp;&nbsp;<img src="https://skills.syvixor.com/api/icons?i=apple" />&nbsp;&nbsp;<img src="https://skills.syvixor.com/api/icons?i=nixos" />&nbsp;&nbsp;<img src="https://skills.syvixor.com/api/icons?i=claudecode" />&nbsp;&nbsp;<img src="https://skills.syvixor.com/api/icons?i=7zip" />&nbsp;&nbsp;<img src="https://skills.syvixor.com/api/icons?i=kitty" />&nbsp;&nbsp;<img src="https://skills.syvixor.com/api/icons?i=omarchy" />&nbsp;&nbsp;<img src="https://aerynos.com/_astro/logo.PPKEz_S1.svg" height="48" width="48" />
+  <img src="https://skillicons.dev/icons?i=py,rust,html,discord,windows,linux,git,vscodium,github"
 </div>
 
 ## Socials
-+ [My Codeberg](https://codeberg.org/akettunen) (also linked in profile)
++ [My Codeberg](https://codeberg.org/akettunen) (also linked in profile) <img width="64" height="64" alt="codeberg" src="https://github.com/user-attachments/assets/1195c5b5-8f0e-4082-b386-3fc469f4d068" />
+"
 + [Add me on Discord](https://discord.com/users/1555173111761215622) (also linked in profile)
 
 <p>
