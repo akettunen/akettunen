@@ -1,6 +1,6 @@
 # About me:
 
-**Finnish translator** for [ES-DE](https://es-de.org/) project.
+<img width="12" height="12" alt="image" src="https://github.com/user-attachments/assets/aec0e79b-9cba-4aec-8831-09c3ddb4b7b5" />  **Finnish translator** for [ES-DE](https://es-de.org/) project.
 
 ## Skills
 <div align="left">
